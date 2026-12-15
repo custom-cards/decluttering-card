@@ -6,7 +6,6 @@
   "scripts": {
     "build": "npm run lint && npm run rollup",
     "rollup": "rollup -c",
-    "babel": "babel dist/decluttering-card.js --out-file dist/decluttering-card.js",
     "lint": "eslint src/*.ts",
     "postversion": "npm run build",
     "start": "rollup -c --watch"
@@ -40,7 +39,6 @@
     "@semantic-release/release-notes-generator": "^10.0.3",
     "@typescript-eslint/eslint-plugin": "^2.24.0",
     "@typescript-eslint/parser": "^2.24.0",
-    "babel-cli": "^6.26.0",
     "conventional-changelog-conventionalcommits": "^5.0.0",
     "eslint": "^6.8.0",
     "eslint-config-airbnb-base": "^14.1.0",
@@ -62,5 +60,10 @@
     "home-assistant-js-websocket": "^5.1.0",
     "lit-element": "^2.3.0",
     "resize-observer": "^1.0.0"
+  },
+  "overrides": {
+    "cross-spawn": "^7.1.2",
+    "handlebars": "^4.7.10",
+    "@babel/traverse": "^7.23.2"
   }
 }
