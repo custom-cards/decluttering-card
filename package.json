@@ -62,8 +62,10 @@
     "resize-observer": "^1.0.0"
   },
   "overrides": {
+    "@babel/traverse": "^7.23.2",
     "cross-spawn": "^7.1.2",
     "handlebars": "^4.7.10",
-    "@babel/traverse": "^7.23.2"
+    "picomatch": "2.3.2",
+    "tmp": "0.2.6"
   }
 }
