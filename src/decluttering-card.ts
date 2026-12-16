@@ -51,7 +51,8 @@ class DeclutteringCard extends LitElement {
       }
       #root {
         height: 100%;
-      }`;
+      }
+    `;
   }
 
   protected firstUpdated(): void {
