@@ -12,13 +12,13 @@ jobs:
       new_release_version: ${{ steps.semantic.outputs.new_release_version }}
 
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v7
       - name: Use Node.js 18.x
-        uses: actions/setup-node@v3.6.0
+        uses: actions/setup-node@v7
         with:
           node-version: 18.x
       - name: Cache Node.js modules
-        uses: actions/cache@v3.3.1
+        uses: actions/cache@v6
         with:
           path: ~/.npm # npm cache files are stored in `~/.npm` on Linux/macOS
           key: ${{ runner.OS }}-node-18.x-${{ hashFiles('**/package-lock.json') }}
