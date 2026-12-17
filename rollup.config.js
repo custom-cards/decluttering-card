@@ -1,7 +1,6 @@
-import typescript from 'rollup-plugin-typescript2';
+import esbuild from 'rollup-plugin-esbuild';
 import commonjs from '@rollup/plugin-commonjs';
 import nodeResolve from '@rollup/plugin-node-resolve';
-import babel from '@rollup/plugin-babel';
 import { terser } from 'rollup-plugin-terser';
 import serve from 'rollup-plugin-serve';
 import json from '@rollup/plugin-json';
@@ -22,26 +21,11 @@ const serveopts = {
 const plugins = [
   nodeResolve({}),
   commonjs(),
-  typescript(),
+  esbuild({ target: 'es2017' }),
   json(),
-  babel({
-    exclude: 'node_modules/**',
-    babelHelpers: 'bundled',
-    babelrc: false,
-    presets: [
-      '@babel/preset-env',
-      {
-        useBuiltIns: 'entry',
-        targets: '> 0.25%, not dead',
-      },
-    ],
-  }),
   dev && serve(serveopts),
   !dev &&
     terser({
-      // format: {
-      //   comments: false,
-      // },
       mangle: {
         safari10: true,
       },
