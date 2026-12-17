@@ -4,11 +4,12 @@
   "description": "Decluttering Card for Lovelace",
   "main": "dist/decluttering-card.js",
   "scripts": {
-    "build": "npm run lint && npm run rollup",
+    "build": "npm run lint && npm run typecheck && npm run rollup",
     "rollup": "rollup -c",
     "lint": "eslint src/*.ts",
     "postversion": "npm run build",
-    "start": "rollup -c --watch"
+    "start": "rollup -c --watch",
+    "typecheck": "tsc --noEmit"
   },
   "repository": {
     "type": "git",
@@ -24,10 +25,6 @@
   },
   "homepage": "https://github.com/custom-cards/decluttering-card/README.md",
   "devDependencies": {
-    "@babel/core": "^7.29.20",
-    "@babel/plugin-proposal-class-properties": "^7.8.3",
-    "@babel/plugin-proposal-decorators": "^7.8.3",
-    "@rollup/plugin-babel": "^6.0.3",
     "@rollup/plugin-commonjs": "^24.0.1",
     "@rollup/plugin-json": "^6.0.0",
     "@rollup/plugin-node-resolve": "^15.0.1",
@@ -50,10 +47,11 @@
     "prettier-eslint": "^9.0.1",
     "rollup-plugin-serve": "^1.0.1",
     "rollup-plugin-terser": "^5.3.0",
-    "rollup-plugin-typescript2": "^0.26.0",
     "ts-lit-plugin": "^1.2.1",
     "typescript": "^3.8.3",
-    "typescript-styled-plugin": "^0.15.0"
+    "typescript-styled-plugin": "^0.15.0",
+    "rollup-plugin-esbuild": "^6.2.1",
+    "esbuild": "^0.25.0"
   },
   "dependencies": {
     "custom-card-helpers": "^1.5.0",
