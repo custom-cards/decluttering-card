@@ -8,7 +8,7 @@
     "rollup": "rollup -c",
     "lint": "eslint src/*.ts",
     "postversion": "npm run build",
-    "start": "rollup -c --watch",
+    "start": "concurrently -n types,rollup \"tsc --noEmit --watch --preserveWatchOutput\" \"rollup -c --watch\"",
     "typecheck": "tsc --noEmit"
   },
   "repository": {
@@ -36,7 +36,9 @@
     "@semantic-release/release-notes-generator": "^10.0.3",
     "@typescript-eslint/eslint-plugin": "^2.24.0",
     "@typescript-eslint/parser": "^2.24.0",
+    "concurrently": "^8.2.2",
     "conventional-changelog-conventionalcommits": "^5.0.0",
+    "esbuild": "^0.25.0",
     "eslint": "^6.8.0",
     "eslint-config-airbnb-base": "^14.1.0",
     "eslint-config-prettier": "^6.10.0",
@@ -45,13 +47,12 @@
     "npm": "^9.6.3",
     "prettier": "^1.19.0",
     "prettier-eslint": "^9.0.1",
+    "rollup-plugin-esbuild": "^6.2.1",
     "rollup-plugin-serve": "^1.0.1",
     "rollup-plugin-terser": "^5.3.0",
     "ts-lit-plugin": "^1.2.1",
     "typescript": "^3.8.3",
-    "typescript-styled-plugin": "^0.15.0",
-    "rollup-plugin-esbuild": "^6.2.1",
-    "esbuild": "^0.25.0"
+    "typescript-styled-plugin": "^0.15.0"
   },
   "dependencies": {
     "custom-card-helpers": "^1.5.0",
