@@ -8,7 +8,7 @@
     "rollup": "rollup -c",
     "lint": "eslint src/*.ts",
     "postversion": "npm run build",
-    "start": "concurrently -n types,rollup \"tsc --noEmit --watch --preserveWatchOutput\" \"rollup -c --watch\"",
+    "start": "concurrently --kill-others -n types,rollup \"tsc --noEmit --watch --preserveWatchOutput\" \"rollup -c --watch\"",
     "typecheck": "tsc --noEmit"
   },
   "repository": {
