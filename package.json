@@ -70,6 +70,7 @@
     "http-cache-semantics": "4.3.0",
     "decode-uri-component": "0.5.1",
     "@tootallnate/once": "2.0.1",
-    "ip": "2.0.1"
+    "ip": "2.0.1",
+    "tar": "8.2.1"
   }
 }
