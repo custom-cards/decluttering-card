@@ -45,7 +45,6 @@
     "eslint-config-prettier": "^6.10.0",
     "eslint-plugin-import": "^2.20.1",
     "eslint-plugin-prettier": "^3.1.2",
-    "npm": "^9.6.3",
     "prettier": "^1.19.0",
     "prettier-eslint": "^9.0.1",
     "rollup-plugin-serve": "^1.0.1",
@@ -66,6 +65,11 @@
     "cross-spawn": "^7.1.2",
     "handlebars": "^4.7.10",
     "picomatch": "2.3.2",
-    "tmp": "0.2.6"
+    "tmp": "0.2.7",
+    "postcss-selector-parser": "6.1.6",
+    "http-cache-semantics": "4.3.0",
+    "decode-uri-component": "0.5.1",
+    "@tootallnate/once": "2.0.1",
+    "ip": "2.0.1"
   }
 }
